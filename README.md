@@ -42,6 +42,7 @@ student-performance-system/
 │
 ├── modules/
 │   ├── directories.py
+│   ├── rating.py
 │   ├── gradebook.py
 │   ├── rating.py
 │   └── reports.py
