@@ -47,7 +47,11 @@ student-performance-system/
 │   └── reports.py
 │
 ├── tests/
-│   └── ...
+│   └── test_database.py
+│   ├── test_fradebook.py
+│   ├── test_rating.py
+│   ├── test_reports.py
+│   └── _init_.py
 │
 ├── README.md
 ├── .gitignore
